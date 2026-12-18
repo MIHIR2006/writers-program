@@ -17,6 +17,9 @@ const inconsolata = Inconsolata({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://writers.keploy.io"),
+  authors: [{ name: "Keploy.io" }],
+  alternates: { canonical: "/" },
   title: "Keploy's Writers Program",
   description: "Get into a community of Technical Writers where you get the right Recognition, Growth, Networking, Earning & Rewards",
 };
