@@ -1,39 +1,21 @@
 "use client";
 
 import { useTheme } from "next-themes";
-import { useEffect, useState } from "react";
 import { Sun, Moon } from "lucide-react";
 
 export function ThemeToggle() {
-    const { theme, setTheme } = useTheme();
-    const [mounted, setMounted] = useState(false);
+    const { resolvedTheme, setTheme } = useTheme();
 
-    useEffect(() => {
-        setMounted(true);
-    }, []);
-
-    if (!mounted) {
-        return (
-            <button
-                className="p-2 rounded-lg bg-gray-200 dark:bg-gray-700"
-                aria-label="Toggle theme"
-            >
-                <Sun className="h-5 w-5" />
-            </button>
-        );
-    }
-
+    // Icons are switched purely with CSS (`dark:` variant), so the markup is
+    // identical on the server and the client and no mounted-state is needed.
     return (
         <button
-            onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
+            onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
             className="p-2 rounded-lg bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors"
-            aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
+            aria-label="Toggle theme"
         >
-            {theme === "dark" ? (
-                <Sun className="h-5 w-5 text-yellow-500" />
-            ) : (
-                <Moon className="h-5 w-5 text-slate-700" />
-            )}
+            <Moon className="h-5 w-5 text-slate-700 dark:hidden" />
+            <Sun className="hidden h-5 w-5 text-yellow-500 dark:block" />
         </button>
     );
 }
