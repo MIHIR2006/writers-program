@@ -3,7 +3,7 @@ import { FaXTwitter, FaHashnode } from "react-icons/fa6";
 import Link from "next/link";
 
 const socialLinks = [
-    { name: "Slack", url: "https://keploy.slack.com/", icon: FaSlack },
+    { name: "Slack", url: "https://keploy.io/slack", icon: FaSlack },
     { name: "Twitter", url: "https://twitter.com/Keployio", icon: FaXTwitter },
     { name: "Youtube", url: "https://www.youtube.com/channel/UC6OTg7F4o0WkmNtSoob34lg", icon: FaYoutube },
     { name: "Linkedin", url: "https://www.linkedin.com/company/keploy/", icon: FaLinkedin },

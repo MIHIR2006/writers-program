@@ -32,7 +32,7 @@ export default function Home() {
                                     Register Now!
                                 </Link>
                                 <Link
-                                    href="https://join.slack.com/t/keploy/shared_invite/zt-357qqm9b5-PbZRVu3Yt2rJIa6ofrwWNg"
+                                    href="https://keploy.io/slack"
                                     target="_blank"
                                     className="px-6 py-3 bg-slate-900 dark:bg-slate-700 text-white font-semibold rounded-lg hover:bg-slate-800 dark:hover:bg-slate-600 transition-colors"
                                 >
@@ -172,7 +172,7 @@ export default function Home() {
                                 className="mx-auto mb-6 rounded-lg"
                             />
                             <Link
-                                href="https://join.slack.com/t/keploy/shared_invite/zt-357qqm9b5-PbZRVu3Yt2rJIa6ofrwWNg"
+                                href="https://keploy.io/slack"
                                 target="_blank"
                                 className="inline-block px-8 py-3 bg-white text-primary font-semibold rounded-lg hover:bg-gray-100 transition-colors"
                             >
@@ -184,7 +184,7 @@ export default function Home() {
                                 Connect with writers, mentors, and enthusiasts worldwide who share a passion for crafting content and exploring the layers of technology!
                             </h2>
                             <div className="flex space-x-6">
-                                <SocialLink href="https://keploy.slack.com/" icon="fa-brands fa-slack" />
+                                <SocialLink href="https://keploy.io/slack" icon="fa-brands fa-slack" />
                                 <SocialLink href="https://twitter.com/Keployio" icon="fa-brands fa-x-twitter" />
                                 <SocialLink href="https://www.youtube.com/channel/UC6OTg7F4o0WkmNtSoob34lg" icon="fa-brands fa-youtube" />
                                 <SocialLink href="https://www.linkedin.com/company/keploy/" icon="fa-brands fa-linkedin" />

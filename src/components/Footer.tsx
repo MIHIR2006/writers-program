@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 const socialLinks = [
-    { href: "https://keploy.slack.com/", label: "Slack", icon: "fa-brands fa-slack" },
+    { href: "https://keploy.io/slack", label: "Slack", icon: "fa-brands fa-slack" },
     { href: "https://twitter.com/Keployio", label: "Twitter", icon: "fa-brands fa-x-twitter" },
     { href: "https://www.youtube.com/channel/UC6OTg7F4o0WkmNtSoob34lg", label: "YouTube", icon: "fa-brands fa-youtube" },
     { href: "https://www.linkedin.com/company/keploy/", label: "LinkedIn", icon: "fa-brands fa-linkedin" },
