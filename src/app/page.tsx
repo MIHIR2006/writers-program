@@ -27,6 +27,7 @@ export default function Home() {
                                 <Link
                                     href="https://forms.gle/R7RbuL39sc1TFW449"
                                     target="_blank"
+                                    rel="noopener noreferrer"
                                     className="px-6 py-3 bg-primary text-white font-semibold rounded-lg hover:bg-primary/90 transition-colors"
                                 >
                                     Register Now!
@@ -34,6 +35,7 @@ export default function Home() {
                                 <Link
                                     href="https://keploy.io/slack"
                                     target="_blank"
+                                    rel="noopener noreferrer"
                                     className="px-6 py-3 bg-slate-900 dark:bg-slate-700 text-white font-semibold rounded-lg hover:bg-slate-800 dark:hover:bg-slate-600 transition-colors"
                                 >
                                     Join Community
@@ -62,6 +64,7 @@ export default function Home() {
                     <Link
                         href="https://keploy.io/blog"
                         target="_blank"
+                        rel="noopener noreferrer"
                         className="inline-block px-6 py-3 bg-slate-900 dark:bg-slate-800 text-white font-semibold rounded-lg hover:bg-slate-700 transition-colors border border-slate-600"
                     >
                         Read our Blogs
@@ -148,6 +151,7 @@ export default function Home() {
                         <Link
                             href="https://github.com/keploy/writers-program/blob/main/README.md"
                             target="_blank"
+                            rel="noopener noreferrer"
                             className="inline-block px-6 py-3 bg-slate-900 dark:bg-slate-700 text-white font-semibold rounded-lg hover:bg-slate-800 dark:hover:bg-slate-600 transition-colors"
                         >
                             Know More!
@@ -174,6 +178,7 @@ export default function Home() {
                             <Link
                                 href="https://keploy.io/slack"
                                 target="_blank"
+                                rel="noopener noreferrer"
                                 className="inline-block px-8 py-3 bg-white text-primary font-semibold rounded-lg hover:bg-gray-100 transition-colors"
                             >
                                 Join Slack
@@ -184,11 +189,11 @@ export default function Home() {
                                 Connect with writers, mentors, and enthusiasts worldwide who share a passion for crafting content and exploring the layers of technology!
                             </h2>
                             <div className="flex space-x-6">
-                                <SocialLink href="https://keploy.io/slack" icon="fa-brands fa-slack" />
-                                <SocialLink href="https://twitter.com/Keployio" icon="fa-brands fa-x-twitter" />
-                                <SocialLink href="https://www.youtube.com/channel/UC6OTg7F4o0WkmNtSoob34lg" icon="fa-brands fa-youtube" />
-                                <SocialLink href="https://www.linkedin.com/company/keploy/" icon="fa-brands fa-linkedin" />
-                                <SocialLink href="https://keploy.hashnode.dev" icon="fa-brands fa-hashnode" />
+                                <SocialLink href="https://keploy.io/slack" icon="fa-brands fa-slack" label="Join our Slack community" />
+                                <SocialLink href="https://twitter.com/Keployio" icon="fa-brands fa-x-twitter" label="Twitter" />
+                                <SocialLink href="https://www.youtube.com/channel/UC6OTg7F4o0WkmNtSoob34lg" icon="fa-brands fa-youtube" label="YouTube" />
+                                <SocialLink href="https://www.linkedin.com/company/keploy/" icon="fa-brands fa-linkedin" label="LinkedIn" />
+                                <SocialLink href="https://keploy.hashnode.dev" icon="fa-brands fa-hashnode" label="Hashnode" />
                             </div>
                         </div>
                     </div>
@@ -230,12 +235,13 @@ function CriteriaItem({ index, title, children }: { index: number; title: string
     );
 }
 
-function SocialLink({ href, icon }: { href: string; icon: string }) {
+function SocialLink({ href, icon, label }: { href: string; icon: string; label: string }) {
     return (
         <Link
             href={href}
             target="_blank"
             rel="noopener noreferrer"
+            aria-label={label}
             className="text-white hover:text-gray-200 transition-colors"
         >
             <i className={`${icon} text-2xl`}></i>
