@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ThemeToggle } from "./ThemeToggle";
 import { Menu, X } from "lucide-react";
+import { withBasePath } from "@/lib/basePath";
 
 const navLinks = [
     { href: "#home", label: "Home" },
@@ -24,7 +25,7 @@ export function Header() {
                 <div className="flex items-center justify-between h-16">
                     <Link href="/" className="flex items-center">
                         <Image
-                            src="/images/keploy-logo.png"
+                            src={withBasePath("/images/keploy-logo.png")}
                             alt="Keploy Logo"
                             width={120}
                             height={40}

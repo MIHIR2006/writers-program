@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { SocialSidebar } from "@/components/SocialSidebar";
+import { withBasePath } from "@/lib/basePath";
 
 export default function Home() {
     return (
@@ -44,7 +45,7 @@ export default function Home() {
                         </div>
                         <div className="hidden lg:block">
                             <Image
-                                src="/images/bunny-removebg.png"
+                                src={withBasePath("/images/bunny-removebg.png")}
                                 alt="Keploy Mascot"
                                 width={500}
                                 height={500}
@@ -169,7 +170,7 @@ export default function Home() {
                         <div className="text-center">
                             <h3 className="text-xl font-mono mb-6">Get Involved In The Community Today!</h3>
                             <Image
-                                src="/images/slack.png"
+                                src={withBasePath("/images/slack.png")}
                                 alt="Slack Community"
                                 width={500}
                                 height={333}
@@ -206,7 +207,7 @@ export default function Home() {
 function OfferCard({ imageSrc, title, description }: { imageSrc: string; title: string; description: string }) {
     return (
         <div className="bg-slate-50 dark:bg-slate-700 rounded-xl p-8 text-center transition-colors duration-300">
-            <Image src={imageSrc} alt={title} width={130} height={130} className="mx-auto mb-6" unoptimized />
+            <Image src={withBasePath(imageSrc)} alt={title} width={130} height={130} className="mx-auto mb-6" unoptimized />
             <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-4">{title}</h3>
             <p className="text-slate-600 dark:text-slate-300">{description}</p>
         </div>
@@ -218,7 +219,7 @@ function ProcessStep({ number, title, imageSrc, children }: { number: string; ti
         <div className="bg-white dark:bg-slate-800 rounded-xl p-6 shadow-sm transition-colors duration-300">
             <div className="flex items-center gap-4 mb-4">
                 <span className="text-2xl font-bold text-slate-900 dark:text-white">{number}</span>
-                <Image src={imageSrc} alt={title} width={80} height={80} className="rounded" unoptimized />
+                <Image src={withBasePath(imageSrc)} alt={title} width={80} height={80} className="rounded" unoptimized />
             </div>
             <h2 className="text-xl font-bold text-slate-900 dark:text-white mb-2">{title}</h2>
             <p className="text-slate-600 dark:text-slate-300">{children}</p>

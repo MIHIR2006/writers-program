@@ -4,6 +4,7 @@ import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { withBasePath } from "@/lib/basePath";
 
 const lato = Lato({
   variable: "--font-lato",
@@ -36,7 +37,7 @@ export default function RootLayout({
           rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
         />
-        <link rel="icon" href="/images/favicon.png" type="image/png" />
+        <link rel="icon" href={withBasePath("/images/favicon.png")} type="image/png" />
       </head>
       <body
         className={`${lato.variable} ${inconsolata.variable} font-sans antialiased bg-white dark:bg-slate-900 text-gray-900 dark:text-gray-100`}
